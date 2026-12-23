@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<!-- Must equal PRODUCT_BUNDLE_IDENTIFIER in Config/Project.xcconfig -->
+			<key>PayloadType</key>
+			<string>io.github.psso-migration</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.psso-migration.settings</string>
+			<key>PayloadUUID</key>
+			<string>8FBC3355-5627-4610-803E-AA7DA969A965</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+
+			<key>OrganizationName</key>
+			<string>Contoso</string>
+			<key>EmailDomain</key>
+			<string>contoso.com</string>
+			<key>AccentColor</key>
+			<string>2563EB</string>
+			<key>SupportEmail</key>
+			<string>helpdesk@contoso.com</string>
+			<key>SupportURL</key>
+			<string>https://help.contoso.com</string>
+			<key>MDMProvider</key>
+			<string>generic</string>
+			<key>MDMName</key>
+			<string>Contoso MDM</string>
+			<key>MigrationDeadline</key>
+			<date>2030-01-31T17:00:00Z</date>
+			<key>PreventQuit</key>
+			<false/>
+			<key>LaunchAtLogin</key>
+			<true/>
+			<key>ReminderIntervalHours</key>
+			<integer>6</integer>
+			<key>RemoveAppWhenComplete</key>
+			<true/>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>pSSO Migration settings</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.psso-migration</string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>34504E40-FFE2-4B3A-BEE3-36423A9B1C64</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

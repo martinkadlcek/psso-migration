@@ -1,0 +1,8 @@
+// Build identity of the app. Change these when you ship your own build.
+//
+// The bundle identifier is also the preference domain the app reads its
+// configuration from, so PayloadType in your configuration profile must match.
+PRODUCT_BUNDLE_IDENTIFIER = io.github.psso-migration
+
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1

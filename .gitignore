@@ -1,0 +1,8 @@
+.DS_Store
+build/
+dist/
+xcuserdata/
+*.xcuserstate
+*.pkg
+*.dmg
+.env

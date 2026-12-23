@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>OrganizationName</key>
+	<string>Contoso</string>
+	<key>EmailDomain</key>
+	<string>contoso.com</string>
+	<key>AccentColor</key>
+	<string>0F766E</string>
+	<key>SupportPhone</key>
+	<string>+1 555 0100</string>
+	<key>SupportEmail</key>
+	<string>helpdesk@contoso.com</string>
+	<key>SupportURL</key>
+	<string>https://help.contoso.com</string>
+	<key>MDMName</key>
+	<string>Contoso MDM</string>
+</dict>
+</plist>

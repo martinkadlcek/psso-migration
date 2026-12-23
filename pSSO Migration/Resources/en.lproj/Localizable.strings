@@ -1,0 +1,183 @@
+/* General */
+"step" = "Step";
+"of" = "of";
+"next" = "Next";
+"finish" = "Finish";
+"start_migration" = "Start Migration";
+"checking" = "Checking...";
+"recheck" = "Recheck Installation";
+"continue_now" = "Continue Now";
+"language_english" = "English";
+"language_czech" = "Čeština";
+
+/* Welcome Screen */
+"welcome_overview" = "This wizard will guide you through migration from your current on-prem domain account to Microsoft Entra ID using SSO. The process is secure, simple, and will help you access company resources more easily.";
+"estimated_time" = "Estimated time: 15-30 minutes";
+"why_migrate" = "Why migrate? To improve security, simplify login, and enable modern company features.";
+"steps_overview" = "Migration steps:";
+"step1" = "Check Company Portal installation";
+"step3" = "Enroll device into Entra ID using the profile";
+"step4" = "Demobilize your local/domain account";
+"step5" = "Disconnect device from on-prem domain";
+"migration_visual_guide" = "Follow the step-by-step guide to complete your migration smoothly.";
+
+/* Check Portal */
+"check_portal_title" = "Check Company Portal";
+"check_portal_description" = "Microsoft Company Portal is required for device enrollment into Microsoft Entra ID. We'll automatically check if it's installed on your device.";
+"portal_not_installed" = "Company Portal is not installed";
+"portal_installed" = "Company Portal is installed ✓";
+"install_portal" = "Install Company Portal";
+"install_portal_instructions" = "Click the button below to open the App Store and install Microsoft Company Portal. After installation, click 'Recheck' to validate.";
+"portal_visual_guide" = "Company Portal enables secure access to company resources and device management.";
+
+/* Device Enrollment */
+"enroll_device_title" = "Enroll Device into Entra ID";
+"enroll_device_description" = "The Platform SSO profile is installed. Now your device needs to enroll into Microsoft Entra ID to enable SSO authentication.";
+"enroll_visual_guide" = "Device enrollment enables seamless single sign-on across all company resources.";
+"enrollment_complete" = "Device enrolled successfully ✓";
+"enrollment_pending" = "Enrollment in progress...";
+
+/* Demobilize */
+"demobilize_account" = "Demobilize Local Account";
+"demobilize_auto_info" = "This app will automatically convert your mobile AD account to a local account. Your account will remain on the computer with all data preserved. Admin privileges will be maintained.";
+"demobilize_auto_description" = "Click the button below to start the automated demobilization process. You will be asked for your admin password.";
+"demobilize_automated" = "Run Automated Demobilization";
+"demobilizing" = "Demobilizing account...";
+"demobilize_success" = "Account demobilized successfully ✓";
+"demobilize_visual_guide" = "Demobilizing your account ensures you use only Microsoft Entra ID credentials going forward.";
+
+/* Disconnect */
+"disconnect_domain" = "Disconnect from Domain";
+"run_automated_disconnect" = "Run Automated Disconnection";
+"disconnecting" = "Disconnecting...";
+"domain_disconnected" = "Domain disconnected successfully ✓";
+"disconnect_visual_guide" = "Disconnecting from the domain completes your migration to Microsoft Entra ID.";
+
+/* Complete */
+"migration_complete" = "Migration Complete!";
+"migration_complete_description" = "Congratulations! Your device has been successfully migrated to Microsoft Entra ID. You can now enjoy improved security and easier access to company resources.";
+"whats_next" = "What's next?";
+"next_step1" = "Restart your device to apply all changes";
+"next_step2" = "Sign in with your Microsoft Entra ID credentials";
+"next_step3" = "All your apps and data are preserved";
+"close_app" = "Close Application";
+"success_message" = "Your migration is complete!";
+
+/* Initial Validation */
+"checking_migration_status" = "Checking migration status...";
+"migration_already_complete" = "Migration Already Complete!";
+"migration_complete_details" = "Your device is already enrolled in Microsoft Entra ID and disconnected from the on-premises domain. No further action needed.";
+"delete_app_now" = "Delete This App";
+"deleting_app" = "Deleting app and cleaning up...";
+
+/* MDM actions */
+"open_system_settings" = "Open System Settings (Profiles)";
+
+/* Error Messages */
+"unknown_error" = "Unknown error";
+"account_demobilized_success" = "Account demobilized successfully";
+"domain_disconnected_success" = "Domain disconnected successfully";
+"failed_trigger_sync" = "Failed to trigger sync";
+"app_deleted_success" = "App deleted successfully";
+
+/* Platform SSO profile */
+"wait_for_profile" = "Wait for Platform SSO Profile";
+"profile_auto_push" = "Platform SSO profile will be pushed automatically";
+"profile_push_time" = "Usually takes 1-5 minutes after Company Portal is installed";
+"profile_installed" = "Platform SSO profile is installed ✓";
+"check_count" = "Checked %d times";
+"check_profile" = "Check Profile Status";
+"auto_advance_in" = "Continuing automatically in %d seconds...";
+
+/* Helpful Tips */
+"helpful_tips" = "💡 Helpful Tips";
+"tip_ensure_network" = "Ensure you're connected to the company network or VPN";
+"tip_usually_takes" = "Profile push usually completes within 1-5 minutes";
+
+/* Password Prompts */
+"demobilize_auth_required" = "Administrator Authentication Required";
+"demobilize_auth_prompt" = "Please enter your current account password (the one you use to log into this Mac).";
+"enter_password" = "Password";
+"cancel" = "Cancel";
+"password_required" = "Password is required";
+"operation_cancelled" = "Operation cancelled by user";
+"incorrect_password" = "Incorrect password. Please try again.";
+"demobilization_failed" = "Demobilization failed. Please check the logs.";
+
+/* Enrollment Troubleshooting */
+"open_settings_button" = "Open Settings";
+"reinstall_profile" = "Reinstall Profile";
+"message_requesting_profile_reinstall" = "🔐 Requesting admin privileges to reinstall profile...";
+"message_reinstall_failed" = "❌ Reinstall failed: %@";
+"message_reinstall_success" = "✅ Profile Reinstall Requested!\n\n{mdm} is re-applying the Platform SSO profile.\n\n👉 **Watch for the \"Registration Required\" notification now!**";
+"welcome_short" = "Welcome";
+"portal_short" = "Portal";
+"profile_short" = "Profile";
+"enroll_short" = "Enroll";
+"demobilize_short" = "Demobilize";
+"disconnect_short" = "Disconnect";
+"complete_short" = "Complete";
+
+"not_admin_title" = "Administrator Privileges Required";
+"not_admin_message" = "This migration tool requires administrator privileges to run.\n\nYour account does not have admin rights on this Mac. Please contact IT Support to grant you admin access, or ask an administrator to run this app on your behalf.";
+"not_admin_retry" = "Retry";
+"triggering_notification" = "Triggering notification...";
+"trigger_registration" = "Trigger Registration Notification";
+"reset_platform_sso_button" = "Reset Platform SSO";
+"resetting_platform_sso" = "Resetting Platform SSO state...";
+"platform_sso_reset_success" = "Platform SSO state cleared. Run the registration again.";
+"platform_sso_reset_failed" = "Unable to reset Platform SSO (%@).";
+
+/* Platform SSO Enrollment Instructions */
+
+"check_notification_instructions" = "🔔 **Check for the registration notification:**\n\n1️⃣ Click the **clock icon** in the top-right menu bar to open Notification Center\n\n2️⃣ Look for **'Registration Required'** notification\n\n3️⃣ If you see it, click **'Register'** and follow the enrollment steps\n\n4️⃣ Sign in with your **Entra ID credentials** ({email})\n\n💡 If no notification appears, try clicking the button again.\n\n⏱️ Status will update automatically once enrollment completes.";
+
+/* Demobilize v2.1 - full AD remnant cleanup */
+"demobilize_script_missing" = "The demobilization script is missing from the app bundle. Please reinstall pSSO Migration.";
+"demobilize_requires_admin" = "Your account is not allowed to run administrator commands. Please contact IT Support.";
+"domain_disconnected_cleanup_warning" = "Domain disconnected, but some Active Directory settings are still attached to your account. Please contact IT Support before restarting.";
+"disconnect_cleanup_info" = "After the disconnection the app also removes any leftover Active Directory settings from all user accounts on this Mac, so Platform SSO can sync your password.";
+"demobilize_what_is_removed" = "Removed: the link to the domain account and cached domain settings. Kept: your password, files, keychain, FileVault access and admin rights.";
+
+/* Step picture pager (right column) */
+"frame_previous" = "Previous picture";
+"frame_next" = "Next picture";
+
+/* Enroll step: what to click in each dialog (pictures Step-Enroll-1 ... -7) */
+"enroll_frame_1" = "1. Click the clock in the menu bar to open Notification Center.\n2. Click the \"Registration Required\" notification from Company Portal.";
+"enroll_frame_2" = "A \"Single Sign-On for Mac\" window opens. Click Continue.";
+"enroll_frame_3" = "Enter the password you use to log in to this Mac and click Unlock.";
+"enroll_frame_4" = "Enter your work email ({email}) and click Next. If this window stays blank for over a minute, click Close and continue in the app.";
+"enroll_frame_5" = "Enter your password and click Sign in. If this window stays blank for over a minute, click Close and continue in the app.";
+"enroll_frame_6" = "One more prompt appears. Enter your password again and click Sign In.";
+"enroll_frame_7" = "When you see \"Registration Complete\", click Close. The app then shows \"Device enrolled successfully\".";
+
+/* Demobilize step (pictures Step-Demobilize-1, -2) */
+"demobilize_frame_1" = "Enter the password you use to log in to this Mac and click Continue Now.";
+"demobilize_frame_2" = "Two identical prompts appear one after the other. Click Allow on both.";
+
+/* Disconnect step (picture Step-Disconnect-1) */
+"disconnect_frame_1" = "A \"pSSO Migration wants to make changes\" prompt appears. Enter your Mac password and click OK.";
+
+/* Complete step (picture Step-Complete-1) */
+"complete_frame_1" = "A final \"pSSO Migration wants to make changes\" prompt appears while the app cleans up. Enter your Mac password and click OK.";
+
+/* {org}, {mdm} and {email} are filled from the configuration (see AppConfig.expand) */
+"welcome_title" = "Welcome to {org} SSO Migration";
+"step2" = "Wait for the Platform SSO profile from {mdm}";
+"wait_for_profile_description" = "{mdm} will automatically push the Platform SSO profile to your device. This may take a few minutes.";
+"mdm_info" = "Your device is managed by {mdm}";
+"profile_pending" = "Waiting for the profile from {mdm}...";
+"profile_visual_guide" = "{mdm} will push the Platform SSO configuration profile to enable seamless Microsoft Entra ID authentication.";
+"force_mdm_sync" = "Force {mdm} Sync";
+"open_mdm_agent" = "Open {mdm}";
+"tip_force_sync" = "Use 'Force {mdm} Sync' if waiting longer than 5 minutes";
+"message_syncing_mdm" = "🔄 Syncing with {mdm}...";
+"mdm_agent_not_found" = "The {mdm} app was not found on this Mac";
+"mdm_sync_success" = "{mdm} sync triggered. The profile should appear within 1-5 minutes.";
+"loading_preflight_status" = "Checking your device...";
+"disconnect_auto_info" = "Click the button below to disconnect your device from the on-premises domain.";
+"disconnect_auto_description" = "The binding is removed on this Mac only. The computer record in Active Directory is not deleted.";
+"disconnect_script_missing" = "The disconnect script is missing from the app bundle. Please reinstall pSSO Migration.";
+"disconnect_failed" = "This Mac is still connected to the domain. Please try again or contact IT Support.";
+"deadline_warning" = "⚠️ Days left to complete the migration: %d";

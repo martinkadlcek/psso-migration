@@ -1,0 +1,22 @@
+# Pushing a tag such as v1.0.0 builds the installers and attaches them to a
+# draft release. They are ad-hoc signed; build locally to sign and notarize.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag must match the version in Project.xcconfig
+        run: grep -qx "MARKETING_VERSION = ${GITHUB_REF_NAME#v}" Config/Project.xcconfig
+      - run: command -v shellcheck || brew install shellcheck
+      - run: make check
+      - run: make dist
+      - run: gh release create "$GITHUB_REF_NAME" dist/* --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

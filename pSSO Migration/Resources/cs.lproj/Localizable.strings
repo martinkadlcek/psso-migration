@@ -1,0 +1,183 @@
+/* General */
+"step" = "Krok";
+"of" = "z";
+"next" = "Další";
+"finish" = "Dokončit";
+"start_migration" = "Zahájit migraci";
+"checking" = "Kontroluji...";
+"recheck" = "Zkontrolovat znovu";
+"continue_now" = "Pokračovat nyní";
+"language_english" = "English";
+"language_czech" = "Čeština";
+
+/* Welcome Screen */
+"welcome_overview" = "Tento průvodce vás provede migrací z vašeho aktuálního on-prem doménového účtu na Microsoft Entra ID pomocí SSO. Proces je bezpečný, jednoduchý a pomůže vám snadněji přistupovat ke firemním zdrojům.";
+"estimated_time" = "Odhadovaný čas: 15-30 minut";
+"why_migrate" = "Proč migrovat? Zvýšení bezpečnosti, zjednodušení přihlašování a moderní firemní funkce.";
+"steps_overview" = "Kroky migrace:";
+"step1" = "Zkontrolujte instalaci Company Portal";
+"step3" = "Zaregistrujte zařízení do Entra ID pomocí profilu";
+"step4" = "Demobilizujte svůj místní/doménový účet";
+"step5" = "Odpojte zařízení od on-prem domény";
+"migration_visual_guide" = "Postupujte podle podrobného průvodce pro hladké dokončení migrace.";
+
+/* Check Portal */
+"check_portal_title" = "Kontrola Company Portal";
+"check_portal_description" = "Microsoft Company Portal je vyžadován pro registraci zařízení do Microsoft Entra ID. Automaticky zkontrolujeme, zda je nainstalován na vašem zařízení.";
+"portal_not_installed" = "Company Portal není nainstalován";
+"portal_installed" = "Company Portal je nainstalován ✓";
+"install_portal" = "Nainstalovat Company Portal";
+"install_portal_instructions" = "Klikněte na tlačítko níže pro otevření App Store a instalaci Microsoft Company Portal. Po instalaci klikněte na 'Zkontrolovat znovu' pro ověření.";
+"portal_visual_guide" = "Company Portal umožňuje bezpečný přístup k firemním zdrojům a správu zařízení.";
+
+/* Registrace zařízení */
+"enroll_device_title" = "Zaregistrovat zařízení do Entra ID";
+"enroll_device_description" = "Platform SSO profil je nainstalován. Nyní je potřeba zaregistrovat vaše zařízení do Microsoft Entra ID pro aktivaci SSO autentizace.";
+"enroll_visual_guide" = "Registrace zařízení umožňuje bezproblémové jednotné přihlášení napříč všemi firemními zdroji.";
+"enrollment_complete" = "Zařízení úspěšně zaregistrováno ✓";
+"enrollment_pending" = "Probíhá registrace...";
+
+/* Demobilize */
+"demobilize_account" = "Demobilizovat místní účet";
+"demobilize_auto_info" = "Aplikace automaticky převede váš mobilní AD účet na lokální účet. Váš účet zůstane v počítači se všemi zachovanými daty. Administrátorská práva budou zachována.";
+"demobilize_auto_description" = "Klikněte na tlačítko níže pro spuštění automatizovaného procesu demobilizace. Budete požádáni o zadání hesla správce.";
+"demobilize_automated" = "Spustit automatickou demobilizaci";
+"demobilizing" = "Demobilizuji účet...";
+"demobilize_success" = "Účet úspěšně demobilizován ✓";
+"demobilize_visual_guide" = "Demobilizace vašeho účtu zajišťuje, že budete používat pouze Microsoft Entra ID přihlašovací údaje.";
+
+/* Disconnect */
+"disconnect_domain" = "Odpojit od domény";
+"run_automated_disconnect" = "Spustit automatické odpojení";
+"disconnecting" = "Odpojuji...";
+"domain_disconnected" = "Doména úspěšně odpojena ✓";
+"disconnect_visual_guide" = "Odpojení od domény dokončuje vaši migraci na Microsoft Entra ID.";
+
+/* Complete */
+"migration_complete" = "Migrace dokončena!";
+"migration_complete_description" = "Gratulujeme! Vaše zařízení bylo úspěšně migrováno na Microsoft Entra ID. Nyní můžete využívat vylepšenou bezpečnost a snadnější přístup k firemním zdrojům.";
+"whats_next" = "Co dále?";
+"next_step1" = "Restartujte zařízení pro aplikaci všech změn";
+"next_step2" = "Přihlaste se pomocí vašich Microsoft Entra ID přihlašovacích údajů";
+"next_step3" = "Všechny vaše aplikace a data jsou zachována";
+"close_app" = "Zavřít aplikaci";
+"success_message" = "Vaše migrace je dokončena!";
+
+/* Initial Validation */
+"checking_migration_status" = "Kontroluji stav migrace...";
+"migration_already_complete" = "Migrace již dokončena!";
+"migration_complete_details" = "Vaše zařízení je již zaregistrováno v Microsoft Entra ID a odpojeno od on-premises domény. Není třeba dalších akcí.";
+"delete_app_now" = "Smazat tuto aplikaci";
+"deleting_app" = "Mažu aplikaci a uklízím...";
+
+/* MDM actions */
+"open_system_settings" = "Otevřít Nastavení systému (Profily)";
+
+/* Chybové zprávy */
+"unknown_error" = "Neznámá chyba";
+"account_demobilized_success" = "Účet byl úspěšně demobilizován";
+"domain_disconnected_success" = "Doména byla úspěšně odpojena";
+"failed_trigger_sync" = "Nepodařilo se spustit synchronizaci";
+"app_deleted_success" = "Aplikace byla úspěšně smazána";
+
+/* Platform SSO profile */
+"wait_for_profile" = "Čekání na Platform SSO profil";
+"profile_auto_push" = "Platform SSO profil bude automaticky nainstalován";
+"profile_push_time" = "Obvykle trvá 1-5 minut po instalaci Company Portal";
+"profile_installed" = "Platform SSO profil je nainstalován ✓";
+"check_count" = "Zkontrolováno %d krát";
+"check_profile" = "Zkontrolovat stav profilu";
+"auto_advance_in" = "Automatické pokračování za %d sekund...";
+
+/* Užitečné tipy */
+"helpful_tips" = "💡 Užitečné tipy";
+"tip_ensure_network" = "Ujistěte se, že jste připojeni k firemní síti nebo VPN";
+"tip_usually_takes" = "Instalace profilu obvykle trvá 1-5 minut";
+
+/* Výzvy k zadání hesla */
+"demobilize_auth_required" = "Vyžadováno ověření správce";
+"demobilize_auth_prompt" = "Zadejte prosím heslo svého současného účtu (heslo, které používáte k přihlášení do tohoto Macu).";
+"enter_password" = "Heslo";
+"cancel" = "Zrušit";
+"password_required" = "Heslo je povinné";
+"operation_cancelled" = "Operace zrušena uživatelem";
+"incorrect_password" = "Nesprávné heslo. Zkuste to prosím znovu.";
+"demobilization_failed" = "Demobilizace selhala. Zkontrolujte prosím logy.";
+
+/* Postupy při potížích s registrací */
+"open_settings_button" = "Otevřít Nastavení";
+"reinstall_profile" = "Přeinstalovat profil";
+"message_requesting_profile_reinstall" = "🔐 Vyžaduji oprávnění správce pro opětovnou instalaci profilu...";
+"message_reinstall_failed" = "❌ Přeinstalování selhalo: %@";
+"message_reinstall_success" = "✅ Přeinstalace profilu byla vyžádána!\n\n{mdm} znovu aplikuje Platform SSO profil.\n\n👉 **Sledujte nyní notifikaci \"Registration Required\"!**";
+"welcome_short" = "Vítejte";
+"portal_short" = "Portal";
+"profile_short" = "Profil";
+"enroll_short" = "Registr.";
+"demobilize_short" = "Demob.";
+"disconnect_short" = "Odpojení";
+"complete_short" = "Hotovo";
+
+"not_admin_title" = "Vyžadována oprávnění správce";
+"not_admin_message" = "Tento migrační nástroj vyžaduje oprávnění správce.\n\nVáš účet nemá práva správce na tomto Macu. Kontaktujte prosím IT podporu pro udělení přístupu správce, nebo požádejte správce, aby tuto aplikaci spustil za vás.";
+"not_admin_retry" = "Zkusit znovu";
+"triggering_notification" = "Spouštím notifikaci...";
+"trigger_registration" = "Spustit registrační notifikaci";
+"reset_platform_sso_button" = "Resetovat Platform SSO";
+"resetting_platform_sso" = "Resetuji stav Platform SSO...";
+"platform_sso_reset_success" = "Stav Platform SSO byl vymazán. Spusťte registraci znovu.";
+"platform_sso_reset_failed" = "Platform SSO se nepodařilo resetovat (%@).";
+
+/* Platform SSO Enrollment Instructions */
+
+"check_notification_instructions" = "🔔 **Zkontrolujte registrační notifikaci:**\n\n1️⃣ Klikněte na **ikonu hodin** v pravém horním menu baru pro otevření Centra oznámení\n\n2️⃣ Hledejte notifikaci **'Vyžadována registrace'**\n\n3️⃣ Pokud ji vidíte, klikněte na **'Registrovat'** a postupujte podle registračních kroků\n\n4️⃣ Přihlaste se pomocí **Entra ID přihlašovacích údajů** ({email})\n\n💡 Pokud se notifikace neobjeví, zkuste kliknout na tlačítko znovu.\n\n⏱️ Stav se automaticky aktualizuje po dokončení registrace.";
+
+/* Demobilize v2.1 - full AD remnant cleanup */
+"demobilize_script_missing" = "V aplikaci chybí skript pro demobilizaci. Přeinstalujte prosím pSSO Migration.";
+"demobilize_requires_admin" = "Váš účet nemá oprávnění spouštět administrátorské příkazy. Kontaktujte prosím IT podporu.";
+"domain_disconnected_cleanup_warning" = "Doména byla odpojena, ale u vašeho účtu zůstala některá nastavení Active Directory. Před restartem prosím kontaktujte IT podporu.";
+"disconnect_cleanup_info" = "Po odpojení aplikace také odstraní zbývající nastavení Active Directory ze všech uživatelských účtů na tomto Macu, aby Platform SSO mohlo synchronizovat vaše heslo.";
+"demobilize_what_is_removed" = "Odstraní se: vazba na doménový účet a uložená doménová nastavení. Zůstane: vaše heslo, soubory, klíčenka, přístup k FileVaultu i administrátorská práva.";
+
+/* Stránkování obrázků kroku (pravý sloupec) */
+"frame_previous" = "Předchozí obrázek";
+"frame_next" = "Další obrázek";
+
+/* Krok Registrace: co kliknout v jednotlivých dialozích (obrázky Step-Enroll-1 ... -7) */
+"enroll_frame_1" = "1. Klikněte na hodiny v horní liště, otevře se Oznamovací centrum.\n2. Klikněte na oznámení \"Registration Required\" od aplikace Company Portal.";
+"enroll_frame_2" = "Otevře se okno \"Single Sign-On for Mac\". Klikněte na Continue.";
+"enroll_frame_3" = "Zadejte heslo, kterým se přihlašujete do tohoto Macu, a klikněte na Unlock.";
+"enroll_frame_4" = "Zadejte svůj pracovní e-mail ({email}) a klikněte na Next. Pokud okno zůstane déle než minutu prázdné, klikněte na Close a pokračujte v aplikaci.";
+"enroll_frame_5" = "Zadejte své heslo a klikněte na Sign in. Pokud okno zůstane déle než minutu prázdné, klikněte na Close a pokračujte v aplikaci.";
+"enroll_frame_6" = "Objeví se ještě jedna výzva. Zadejte heslo znovu a klikněte na Sign In.";
+"enroll_frame_7" = "Jakmile uvidíte \"Registration Complete\", klikněte na Close. Aplikace poté zobrazí \"Zařízení bylo úspěšně zaregistrováno\".";
+
+/* Krok Demobilizace (obrázky Step-Demobilize-1, -2) */
+"demobilize_frame_1" = "Zadejte heslo, kterým se přihlašujete do tohoto Macu, a klikněte na Continue Now.";
+"demobilize_frame_2" = "Postupně se objeví dvě stejné výzvy. U obou klikněte na Allow.";
+
+/* Krok Odpojení (obrázek Step-Disconnect-1) */
+"disconnect_frame_1" = "Objeví se výzva \"pSSO Migration wants to make changes\". Zadejte heslo k Macu a klikněte na OK.";
+
+/* Krok Dokončení (obrázek Step-Complete-1) */
+"complete_frame_1" = "Během úklidu se objeví poslední výzva \"pSSO Migration wants to make changes\". Zadejte heslo k Macu a klikněte na OK.";
+
+/* {org}, {mdm} and {email} are filled from the configuration (see AppConfig.expand) */
+"welcome_title" = "Vítejte v migraci SSO – {org}";
+"step2" = "Počkejte na Platform SSO profil ({mdm})";
+"wait_for_profile_description" = "Platform SSO profil se na vaše zařízení nainstaluje automaticky ({mdm}). Může to trvat několik minut.";
+"mdm_info" = "Správa zařízení: {mdm}";
+"profile_pending" = "Čekání na profil ({mdm})...";
+"profile_visual_guide" = "Konfigurační profil Platform SSO umožní bezproblémové ověření pomocí Microsoft Entra ID.";
+"force_mdm_sync" = "Vynutit synchronizaci ({mdm})";
+"open_mdm_agent" = "Otevřít {mdm}";
+"tip_force_sync" = "Pokud čekáte déle než 5 minut, použijte 'Vynutit synchronizaci ({mdm})'";
+"message_syncing_mdm" = "🔄 Synchronizuji ({mdm})...";
+"mdm_agent_not_found" = "Aplikace {mdm} nebyla na tomto Macu nalezena";
+"mdm_sync_success" = "Synchronizace byla spuštěna ({mdm}). Profil by se měl objevit do 1-5 minut.";
+"loading_preflight_status" = "Kontroluji vaše zařízení...";
+"disconnect_auto_info" = "Klikněte na tlačítko níže pro odpojení vašeho zařízení od on-premises domény.";
+"disconnect_auto_description" = "Vazba se odstraní jen na tomto Macu. Záznam počítače v Active Directory se nesmaže.";
+"disconnect_script_missing" = "V balíčku aplikace chybí skript pro odpojení. Přeinstalujte prosím pSSO Migration.";
+"disconnect_failed" = "Tento Mac je stále připojen k doméně. Zkuste to znovu nebo kontaktujte IT podporu.";
+"deadline_warning" = "⚠️ Počet dní do konce termínu migrace: %d";
